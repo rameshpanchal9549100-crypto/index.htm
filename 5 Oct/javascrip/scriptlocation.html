@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Head aur Body Example</title>
+
+  <!-- Head ke andar JavaScript -->
+  <script>
+    function headFunction() {
+      document.getElementById("headDemo").innerHTML = "Yeh text <head> ki JavaScript se badla gaya!";
+    }
+  </script>
+</head>
+
+<body>
+  <h2 style="color: darkblue;">JavaScript in &lt;head&gt; and &lt;body&gt; Example</h2>
+
+  <h3>1️⃣ JavaScript in &lt;head&gt;</h3>
+  <p id="headDemo">Yeh ek paragraph hai (Head Example).</p>
+  <button type="button" onclick="headFunction()">Click Karo (Head Function)</button>
+
+  <hr>
+
+  <h3>2️⃣ JavaScript in &lt;body&gt;</h3>
+  <p id="bodyDemo">Yeh ek paragraph hai (Body Example).</p>
+  <button type="button" onclick="bodyFunction()">Click Karo (Body Function)</button>
+
+  <!-- Body ke andar JavaScript -->
+  <script>
+    function bodyFunction() {
+      document.getElementById("bodyDemo").innerHTML = "Yeh text <body> ki JavaScript se badla gaya!";
+    }
+  </script>
+</body>
+
+</html>

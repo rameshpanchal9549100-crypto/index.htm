@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Objects</h1> 
+<h2>Object Constructors</h2>
+
+<p id="demo"></p>
+
+<script>
+
+// Constructor function for Person objects
+function Person(first, last, age, eye ,lang) {
+  this.firstName = first;
+  this.lastName = last;
+  this.age = age;
+  this.eyeColor = eye;
+  this.lang = true;
+
+}
+const person = new Object({
+  firstName: "John",
+  lastName: "Doe",
+  age: 50,
+  eyeColor: "blue"
+});
+console.log(person.eyeColor)
+// Create two Person objects
+const myFather = new Person("John", "Doe", 50, "blue",'en');
+const myMother = new Person("Sally", "Rally", 48, "green",'en');
+
+// Display age
+document.getElementById("demo").innerHTML =
+"My father is " + person.eyeColor + ". My mother is " + person.eyeColor + "."; 
+// console.log(myFather.age,myFather.firstName)
+// console.log(myFather.lang)
+
+const fruits = ["Banana", "Orange", "Apple" , 564];
+console.log(fruits.toString());
+
+
+</script>
+
+</body>
+</html>

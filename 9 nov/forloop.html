@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For loop</title>
+</head>
+
+<body>
+    <h2> My first for loop program</h2>
+    <p></p>
+    <script>
+        const hour = new Date().getHours();
+        const mint = new Date().getMinutes();
+        const sec = new Date().getSeconds();
+        let z;
+        console.log(hour + ":" + mint  + ":" + sec)
+
+        if (hour < 17) {
+            z = "Good day";
+        } else {
+            z = "Good evening";
+        }
+
+        console.log(z)
+    </script>
+
+</body>
+
+</html>
